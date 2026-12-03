@@ -24,5 +24,4 @@ function ajouterapprenant() {
 function supprimerapprenant(bouton) {
     bouton.parentElement.remove();
 }
-// Commit inutile
 // Recherche d'un apprenant par son nom
