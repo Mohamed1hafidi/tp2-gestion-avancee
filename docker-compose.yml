@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: gestion-apprenants:1.0
+    container_name: app-apprenants-compose
+    ports:
+      - "8081:80"
+    restart: unless-stopped
